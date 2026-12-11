@@ -4,6 +4,9 @@ columns:
     items:
       - {title: Guide, url: /guide/}
       - {title: Plugins, url: /plugins/}
+      - {title: Reference, url: /reference/}
+      - {title: API, url: /api/}
+      - {title: Search, url: /search/}
   - title: Elsewhere
     items:
       - {title: Theme, url: "https://github.com/modootoday/jekyll-theme-modootoday"}

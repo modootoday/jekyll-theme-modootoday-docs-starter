@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: reference.md
+permalink: /reference/index.md
+---

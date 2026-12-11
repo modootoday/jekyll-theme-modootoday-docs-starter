@@ -17,6 +17,8 @@ modootoday:
   language_switcher: header
   # Theme scripts load as files, with no inline script, so the site works under a strict Content-Security-Policy.
   csp: strict
+  # Code blocks in GitHub's light and dark editor palettes instead of the theme's own.
+  code_theme: github
   # One page per record of _data/plugins.json, written by: modootoday-stubs . --records --write
   records:
     plugins: {title: name, description: summary, facts: [category, version, tags], body: readme}
