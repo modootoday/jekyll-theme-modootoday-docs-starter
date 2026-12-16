@@ -8,6 +8,4 @@ members:
   - {name: serve, signature: "example serve [--port N]", text: "Builds and serves the site, rebuilding on change.", since: "1.2"}
   - {name: add, signature: "example add NAME", text: "Adds a plugin from the [plugin directory](../plugins/).", since: "2.0"}
 ---
-# Command reference
-
 Run any command with `--help` for its full options.
