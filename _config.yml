@@ -10,6 +10,8 @@ permalink: pretty
 # A logo from the modootoday mark (or a path to your own image): modootoday: {logo: brand}
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
+  # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
+  preset: terminal
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
   # The languages of the en, ko/ and ja/ pages, with a switcher in the header.
