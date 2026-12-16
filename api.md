@@ -12,8 +12,6 @@ members:
 packages:
   - {name: "api/plugins.json", version: "1", text: "The plugin index, published byte for byte.", url: "/api/plugins.json"}
 ---
-# API reference
-
 The sidebar groups the reference by `group:`; the table lists the files the API publishes.
 
 > [!TIP]

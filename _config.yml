@@ -2,7 +2,7 @@ title: Example Docs
 description: A neutral example site for jekyll-theme-modootoday.
 lang: en
 remote_theme: modootoday/jekyll-theme-modootoday@v1.12.0
-plugins: [jekyll-remote-theme]
+plugins: [jekyll-remote-theme, jekyll-sitemap]
 markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
@@ -19,8 +19,6 @@ modootoday:
   language_switcher: header
   # Theme scripts load as files, with no inline script, so the site works under a strict Content-Security-Policy.
   csp: strict
-  # Code blocks in GitHub's light and dark editor palettes instead of the theme's own.
-  code_theme: github
   # One page per record of _data/plugins.json, written by: modootoday-stubs . --records --write
   records:
     plugins: {title: name, description: summary, facts: [category, version, tags], body: readme}
