@@ -1,0 +1,8 @@
+---
+layout: llms-full
+title: Guide (Markdown)
+description: Documentation guide pages in one Markdown file.
+section: /guide/
+permalink: /llms-guide.txt
+search: false
+---

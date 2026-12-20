@@ -1,0 +1,8 @@
+---
+layout: llms-full
+title: Reference and API (Markdown)
+description: Reference, API, and plugins documentation in one Markdown file.
+section: [/reference/, /api/, /plugins/]
+permalink: /llms-reference.txt
+search: false
+---
