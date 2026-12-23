@@ -19,6 +19,7 @@ modootoday:
   language_switcher: header
   # Theme scripts load as files, with no inline script, so the site works under a strict Content-Security-Policy.
   csp: strict
+  search: {palette: true}
   webmcp: true
   # One page per record of _data/plugins.json, written by: modootoday-stubs . --records --write
   records:
