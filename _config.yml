@@ -9,6 +9,7 @@ kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
 # A logo from the modootoday mark (or a path to your own image): modootoday: {logo: brand}
 exclude: [Gemfile, Gemfile.lock, README.md]
+include: [.well-known]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: terminal
@@ -20,6 +21,7 @@ modootoday:
   # Theme scripts load as files, with no inline script, so the site works under a strict Content-Security-Policy.
   csp: strict
   search: {palette: true}
+  page_actions: {open_in: [claude, chatgpt, perplexity]}
   webmcp: true
   # One page per record of _data/plugins.json, written by: modootoday-stubs . --records --write
   records:
