@@ -1,0 +1,10 @@
+---
+layout: mcp-card
+permalink: /.well-known/mcp.json
+server_name: Example Docs MCP
+endpoint: /mcp
+transport: streamable-http
+capabilities: [tools, resources, prompts, skills]
+resources: [/llms.txt, /llms-full.txt]
+skills_url: /.well-known/agent-skills/index.json
+---
