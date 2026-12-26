@@ -1,0 +1,6 @@
+---
+layout: api-catalog
+permalink: /.well-known/api-catalog
+anchor: /api/
+service-doc: /api/
+---
