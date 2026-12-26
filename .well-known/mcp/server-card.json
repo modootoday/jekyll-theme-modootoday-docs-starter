@@ -1,0 +1,15 @@
+---
+layout: mcp-card
+format: sep-1649
+permalink: /.well-known/mcp/server-card.json
+server_name: Example Docs MCP
+description: Static SEP-1649 v1 MCP Server Card for Example Docs.
+version: "1.0.0"
+endpoint: /mcp
+transport: streamable-http
+capabilities:
+  tools: true
+  resources: true
+  prompts: true
+documentationUrl: /
+---

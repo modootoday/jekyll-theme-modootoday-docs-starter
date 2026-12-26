@@ -1,0 +1,14 @@
+---
+layout: agent-card
+permalink: /.well-known/agent-card.json
+agent_name: Example Docs Agent
+description: Documentation assistant endpoint for Example Docs.
+agent_url: /
+version: "1.0.0"
+protocolVersion: "0.3.0"
+documentationUrl: /
+skills:
+  - id: search-docs
+    name: Search docs
+    description: Search documentation pages and reference entries.
+---
