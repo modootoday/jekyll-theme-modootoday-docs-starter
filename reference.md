@@ -17,6 +17,6 @@ Run any command with `--help` for its full options. See the [Guide](/guide/) for
 
 ## Architecture
 
-<img src="/assets/images/discovery-architecture.svg" alt="Architecture diagram showing one static Example Docs site serving human readers, static data feeds, and machine agent discovery endpoints" width="960" height="360">
+![Architecture diagram showing one static Example Docs site serving human readers, static data feeds, and machine agent discovery endpoints](../assets/images/discovery-architecture.svg)
 
 Every command emits static artifacts only—no database or runtime server is required to serve HTML pages, offline PWA caches, feeds, or `.well-known/` discovery files.

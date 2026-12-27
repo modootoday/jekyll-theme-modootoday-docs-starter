@@ -13,7 +13,7 @@ Every page in this starter is plain GitHub Markdown styled by the theme. Use the
 
 ## Publishing pipeline
 
-<img src="/assets/images/docs-pipeline.svg" alt="Four-stage documentation pipeline from plain Markdown source files through stub generation and GitHub Pages build to HTML, Markdown twins, llms.txt corpora, and JSON endpoints" width="960" height="360">
+![Four-stage documentation pipeline from plain Markdown source files through stub generation and GitHub Pages build to HTML, Markdown twins, llms.txt corpora, and JSON endpoints](../assets/images/docs-pipeline.svg)
 
 Source pages stay single-source: running `modootoday-stubs` keeps Markdown twins, record detail pages, offline PWA files, and vector shards synchronized before the GitHub Pages build runs.
 
@@ -44,7 +44,7 @@ Other supported labels include `status:partial` and `status:planned` for roadmap
 
 | Option | Default | Purpose |
 |---|---|---|
-| `badges` | `true` | Renders inline `status:*` code spans as accessible badges. |
+| `badges` | `true` | Renders inline status code spans as accessible badges. |
 | `csp` | `strict` | Serves theme scripts as external files with zero inline scripts. |
 | `print` | `true` | Enables print-friendly stylesheets for A4 and Letter output. |
 | `doc_reading_time` | `true` | Shows an estimated reading time under each document title. |
