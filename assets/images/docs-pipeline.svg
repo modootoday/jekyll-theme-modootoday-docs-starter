@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="pipeline-title pipeline-desc">
+  <title id="pipeline-title">Documentation Authoring and Publishing Pipeline</title>
+  <desc id="pipeline-desc">Four-stage static pipeline from plain Markdown source files through stub generation and GitHub Pages build to HTML pages, Markdown twins, llms.txt corpora, and JSON endpoints.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="360" rx="10" fill="#0b1120"/>
+  <rect x="16" y="16" width="928" height="328" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="40" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#38bdf8" letter-spacing="1">PUBLISHING PIPELINE</text>
+  <text x="40" y="78" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" fill="#94a3b8">Plain Markdown stays single-source across human pages, offline views, and agent endpoints.</text>
+
+  <!-- Stage 1 -->
+  <rect x="40" y="110" width="192" height="164" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="40" y="110" width="192" height="30" rx="6" fill="#172033"/>
+  <rect x="40" y="130" width="192" height="10" fill="#172033"/>
+  <text x="54" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#34d399">01  SOURCE</text>
+  <text x="54" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f8fafc">*.md (EN, KO, JA)</text>
+  <text x="54" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">_data/plugins.json</text>
+  <text x="54" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">_data/nav/*.yml</text>
+  <text x="54" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">.well-known/*</text>
+
+  <!-- Arrow 1 -->
+  <line x1="234" y1="192" x2="264" y2="192" stroke="#34d399" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="268" y="110" width="192" height="164" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="268" y="110" width="192" height="30" rx="6" fill="#172033"/>
+  <rect x="268" y="130" width="192" height="10" fill="#172033"/>
+  <text x="282" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">02  STUBS</text>
+  <text x="282" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f8fafc">modootoday-stubs</text>
+  <text x="282" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">--twins --records</text>
+  <text x="282" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">--pwa --agent-skill</text>
+  <text x="282" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">--search-vectors</text>
+
+  <!-- Arrow 2 -->
+  <line x1="462" y1="192" x2="492" y2="192" stroke="#34d399" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="496" y="110" width="192" height="164" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <rect x="496" y="110" width="192" height="30" rx="6" fill="#172033"/>
+  <rect x="496" y="130" width="192" height="10" fill="#172033"/>
+  <text x="510" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#38bdf8">03  BUILD &amp; CHECK</text>
+  <text x="510" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f8fafc">jekyll-build-pages</text>
+  <text x="510" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">remote_theme v2.12.0</text>
+  <text x="510" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">csp: strict</text>
+  <text x="510" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e1">schema.strict: true</text>
+
+  <!-- Arrow 3 -->
+  <line x1="690" y1="192" x2="720" y2="192" stroke="#34d399" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <rect x="724" y="110" width="196" height="164" rx="6" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="724" y="110" width="196" height="30" rx="6" fill="#064e3b"/>
+  <rect x="724" y="130" width="196" height="10" fill="#064e3b"/>
+  <text x="738" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#a7f3d0">04  OUTPUTS</text>
+  <text x="738" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#f8fafc">HTML + Print + PWA</text>
+  <text x="738" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a7f3d0">&lt;page&gt;/index.md</text>
+  <text x="738" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a7f3d0">llms.txt + search</text>
+  <text x="738" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a7f3d0">api/plugins.json</text>
+
+  <!-- Footer bar -->
+  <line x1="40" y1="300" x2="920" y2="300" stroke="#1e293b" stroke-width="1"/>
+  <text x="40" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#64748b">CI gate: modootoday-check . _site --twins --byte-exact=api</text>
+  <text x="708" y="324" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#34d399">zero custom plugins</text>
+</svg>
