@@ -11,12 +11,6 @@ sources:
 
 Every page in this starter is plain GitHub Markdown styled by the theme. Use the [Command reference](/reference/) for CLI flags, the [API reference](/api/) for the static JSON catalog, and the [Configuration guide](/configuration/) for site settings.
 
-## Publishing pipeline
-
-![Four-stage documentation pipeline from plain Markdown source files through stub generation and GitHub Pages build to HTML, Markdown twins, llms.txt corpora, and JSON endpoints](../assets/images/docs-pipeline.svg)
-
-Source pages stay single-source: running `modootoday-stubs` keeps Markdown twins, record detail pages, offline PWA files, and vector shards synchronized before the GitHub Pages build runs.
-
 ## Alerts
 
 > [!NOTE]
@@ -56,6 +50,12 @@ echo "<b>code is left alone</b>"
 ```
 
 When `code_run: true` is enabled, compatible snippets expose a copy and run toolbar while keeping the underlying Markdown clean.
+
+## Publishing pipeline
+
+![Four-stage documentation pipeline from plain Markdown source files through stub generation and GitHub Pages build to HTML, Markdown twins, llms.txt corpora, and JSON endpoints](../assets/images/docs-pipeline.svg)
+
+Source pages stay single-source: running `modootoday-stubs` keeps Markdown twins, record detail pages, offline PWA files, and vector shards synchronized before the GitHub Pages build runs.
 
 ## Next steps
 
