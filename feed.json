@@ -1,0 +1,6 @@
+---
+layout: json-feed
+permalink: /feed.json
+title: Example Docs
+description: Plain-Markdown documentation starter for jekyll-theme-modootoday.
+---
