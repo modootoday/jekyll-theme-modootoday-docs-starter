@@ -6,14 +6,6 @@ sources:
   - {title: "Command reference", url: "/reference/"}
   - {title: "API reference", url: "/api/"}
   - {title: "Configuration guide", url: "/configuration/"}
-sections:
-  - alerts
-  - badges
-  - tables
-  - code
-  - pipeline
-  - {c: filetree, name: layout, collapse: true, open: true}
-  - next
 ---
 # Guide
 
@@ -64,22 +56,6 @@ When `code_run: true` is enabled, compatible snippets expose a copy and run tool
 ![Four-stage documentation pipeline from plain Markdown source files through stub generation and GitHub Pages build to HTML, Markdown twins, llms.txt corpora, and JSON endpoints](../assets/images/docs-pipeline.svg)
 
 Source pages stay single-source: running `modootoday-stubs` keeps Markdown twins, record detail pages, offline PWA files, and vector shards synchronized before the GitHub Pages build runs.
-
-## Project layout
-
-- `docs/`
-  - `_config.yml`
-  - `_data/`
-    - `image_dims.yml`
-    - `plugins.json`
-  - `guide.md`
-  - `ko/`
-    - `guide.md`
-  - `ja/`
-    - `guide.md`
-- `assets/`
-  - `images/`
-    - `docs-pipeline.svg`
 
 ## Next steps
 

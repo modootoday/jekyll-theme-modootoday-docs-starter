@@ -3,4 +3,3 @@
 features: {params: {cols: {allowed: [2, 3, 4], required: false}, badge: {allowed: [bottom], required: false}}, slots: {items: {min: 2}}}
 tabs: {i18n: [tabs.label], slots: {panels: {min: 2}, code: {required: true}}}
 cta: {slots: {actions: {required: true, max: 1}}}
-filetree: {params: {collapse: {allowed: [true, false], required: false}, open: {allowed: [true, false], required: false}}}
