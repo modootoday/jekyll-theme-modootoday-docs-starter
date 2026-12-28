@@ -5,7 +5,11 @@ agent_name: Example Docs Agent
 description: Documentation assistant endpoint for Example Docs.
 agent_url: /
 version: "1.0.0"
-protocolVersion: "0.3.0"
+protocolVersion: "1.0"
+supportedInterfaces:
+  - url: https://example.com/
+    protocolBinding: JSONRPC
+    protocolVersion: "1.0"
 documentationUrl: /
 skills:
   - id: search-docs
