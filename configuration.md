@@ -1,5 +1,6 @@
 ---
 title: Configuration
+short_id: config
 description: Reference for site identity, terminal preset, strict security, hybrid search, PWA, and agent discovery keys in _config.yml.
 summary: Every site-level option used by Example Docs under _config.yml, grouped by appearance, search, offline support, security, and records.
 sources:
@@ -32,9 +33,10 @@ Site behavior is configured in `_config.yml` with standard Jekyll keys and the `
 ```yaml
 modootoday:
   code_run: true
+  code_annotations: true # [!code ++]
   link_preview: true
   doc_reading_time: true
-  page_actions: {open_in: [claude, chatgpt, perplexity]}
+  page_actions: {open_in: [claude, chatgpt, perplexity]} # [!code highlight]
   webmcp: true
   agent_skill: true
   records:

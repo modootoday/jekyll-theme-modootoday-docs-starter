@@ -31,6 +31,7 @@ modootoday:
   pwa: {enabled: true, short_name: "Example Docs"}
   print: true
   code_run: true
+  code_annotations: true
   link_preview: true
   doc_reading_time: true
   page_actions: {open_in: [claude, chatgpt, perplexity]}
