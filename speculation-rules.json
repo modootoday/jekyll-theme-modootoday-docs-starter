@@ -1,0 +1,7 @@
+---
+layout: speculation-rules
+permalink: /speculation-rules.json
+mode: prefetch
+eagerness: conservative
+exclude: [/404.html, /s/*]
+---

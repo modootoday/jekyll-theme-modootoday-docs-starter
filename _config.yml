@@ -32,6 +32,7 @@ modootoday:
   print: true
   code_run: true
   code_annotations: true
+  code_line_numbers: true
   link_preview: true
   doc_reading_time: true
   page_actions: {open_in: [claude, chatgpt, perplexity]}
