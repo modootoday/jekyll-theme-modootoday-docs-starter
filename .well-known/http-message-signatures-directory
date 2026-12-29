@@ -1,0 +1,9 @@
+---
+layout: bot-auth
+permalink: /.well-known/http-message-signatures-directory
+keys:
+  - kty: OKP
+    crv: Ed25519
+    kid: example-docs-bot-auth-1
+    x: 11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo
+---

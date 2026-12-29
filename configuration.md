@@ -31,9 +31,12 @@ Site behavior is configured in `_config.yml` with standard Jekyll keys and the `
 ## Discovery and records
 
 ```yaml
+# [!code title:_config.yml]
+# [!code word:code_annotations]
 modootoday:
   code_run: true
   code_annotations: true # [!code ++]
+  code_line_numbers: true
   link_preview: true
   doc_reading_time: true
   page_actions: {open_in: [claude, chatgpt, perplexity]} # [!code highlight]
