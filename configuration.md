@@ -43,8 +43,10 @@ modootoday:
   page_actions: {open_in: [claude, chatgpt, perplexity]} # [!code highlight]
   webmcp: true
   agent_skill: true
+  # [!code collapse:Show config]
   records:
     plugins: {title: name, description: summary, facts: [category, version, tags], body: readme}
+  # [!code collapse:end]
 ```
 
 When you add or edit an entry in `_data/plugins.json`, regenerate the detail stubs and vector shard before committing. See the [Plugins](/plugins/) directory and [API reference](/api/) to inspect how the data maps to pages and `/api/plugins.json`.
