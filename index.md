@@ -24,6 +24,7 @@ Plain Markdown pages, styled by the theme.
 ### Ruby
 
 ```sh
+# [!code title:RubyGems]
 gem install example-tool
 ```
 

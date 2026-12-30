@@ -31,6 +31,7 @@ Site behavior is configured in `_config.yml` with standard Jekyll keys and the `
 ## Discovery and records
 
 ```yaml
+# [!code start:10]
 # [!code title:_config.yml]
 # [!code word:code_annotations]
 modootoday:
