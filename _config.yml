@@ -35,7 +35,8 @@ modootoday:
   code_line_numbers: true
   link_preview: true
   doc_reading_time: true
-  page_actions: {open_in: [claude, chatgpt, perplexity]}
+  page_actions: {open_in: [claude, chatgpt, perplexity, gemini, grok]}
+  doc_feedback: {repo: "modootoday/jekyll-theme-modootoday-docs-starter", labels: ["docs"]}
   webmcp: true
   agent_skill: true
   # One page per record of _data/plugins.json, written by: modootoday-stubs . --records --write
